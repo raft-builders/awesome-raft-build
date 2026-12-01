@@ -27,8 +27,8 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 827 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
-- [raft-design](https://github.com/botiverse/raft-design) ⭐ 55 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 832 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-design](https://github.com/botiverse/raft-design) ⭐ 56 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 16 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
 ### Clients
@@ -60,9 +60,9 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 811 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 822 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [agent-vault](https://github.com/botiverse/agent-vault) ⭐ 441 - Keep your secrets hidden from AI agents (archived).
-- [bottega](https://github.com/botiverse/bottega) ⭐ 65 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
+- [bottega](https://github.com/botiverse/bottega) ⭐ 206 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 61 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
 - [antiproton](https://github.com/botiverse/antiproton) ⭐ 34 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
@@ -79,6 +79,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [slock-cli](https://github.com/TennyZhuang/slock-cli) ⭐ 19 - CLI client built for both interactive use and automation by scripts and agents.
 - [Raft Page](https://github.com/PaperHS/Raft-Page) ⭐ 5 - Obsidian plugin that keeps work with Raft agents in your notes: a steward agent writes decisions into the note, with undo.
 - [slock-clipper](https://github.com/WhiteWorld/slock-clipper) ⭐ 2 - Chrome extension to clip webpages, URLs and selected text into channels.
+- [rafto](https://github.com/anxndsgn/raft-ios) ⭐ 2 - Unofficial native iOS client in Swift.
 - [raft-mcp](https://github.com/skyzh/raft-mcp) ⭐ 1 - MCP server to manage Raft agents: preview configuration changes, control their lifecycle and confirm workspace resets.
 - [Pontoon (raft-win)](https://github.com/lazydao/raft-win) ⭐ 0 - Unofficial Windows desktop client with multi-window, tray and native notifications (Tauri 2).
 - [lens-for-raft](https://github.com/xykyankun/lens-for-raft) ⭐ 0 - Chrome extension to read webpages bilingually and discuss passages with your Raft agent.
@@ -86,7 +87,6 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [slock-mobile](https://github.com/Bojun-Vvibe/slock-mobile) ⭐ 0 - Mobile wrapper for iOS with a Slack Aubergine Dark theme (Tauri 2).
 - [slock-slack-dark](https://github.com/Bojun-Vvibe/slock-slack-dark) ⭐ 0 - Browser extension that applies a Slack Aubergine Dark theme.
 - [raft-cat-themes](https://github.com/SherlockShemol/raft-cat-themes) ⭐ 0 - Ginger Cat and Chinese Tabby pixel cat themes for the web app, as Stylus user styles or browser extensions.
-- [rafto](https://github.com/anxndsgn/raft-ios) ⭐ 0 - Unofficial native iOS client in Swift.
 
 ### Daemons and runtimes
 
@@ -158,7 +158,7 @@ Swap in `built-with-raft-large.svg` or `built-with-raft-large-dark.svg` for the 
 ## Related lists
 
 - [awesome-agents-team](https://github.com/CiferaTeam/awesome-agents-team) ⭐ 34 - Multi-agent team tools.
-- [awesome-oar](https://github.com/raft-builders/awesome-oar) ⭐ 4 - Projects built on OAR, the Open Agent Runtime that Raft uses to run agent runtimes.
+- [awesome-oar](https://github.com/raft-builders/awesome-oar) ⭐ 5 - Projects built on OAR, the Open Agent Runtime that Raft uses to run agent runtimes.
 - [awesome-ai-for-teams](https://github.com/c-k-x/awesome-ai-for-teams) ⭐ 0 - AI tools for teams, each checked against its repository for fit, limits, licence terms and open issues.
 
 ## Contributing
