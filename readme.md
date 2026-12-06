@@ -105,6 +105,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [raft-lark-bridge](https://github.com/lichenkai/raft-lark-bridge) ⭐ 0 - Local bridge that lets Raft agents read and reply to Lark messages as your signed-in account (Chinese).
 - [dingtalk-raft-bridge](https://github.com/SherlockShemol/dingtalk-raft-bridge) ⭐ 0 - Bidirectional bridge from DingTalk robot mentions to Raft agent threads, over Stream mode so no public address is needed.
 - [`@openclaw/raft`](https://www.npmjs.com/package/@openclaw/raft) - OpenClaw channel plugin for Raft CLI wake bridges.
+- [`loopzero-gateway-raft`](https://www.npmjs.com/package/loopzero-gateway-raft) - Raft external agent adapter for loopzero-gateway, over the `raft agent bridge` wake channel.
 
 ### Raft apps
 
