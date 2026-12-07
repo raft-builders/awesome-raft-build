@@ -27,8 +27,8 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 841 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
-- [raft-design](https://github.com/botiverse/raft-design) ⭐ 58 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 842 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-design](https://github.com/botiverse/raft-design) ⭐ 59 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 15 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
 ### Clients
@@ -59,12 +59,12 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 832 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 836 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [agent-vault](https://github.com/botiverse/agent-vault) ⭐ 441 - Keep your secrets hidden from AI agents (archived).
-- [bottega](https://github.com/botiverse/bottega) ⭐ 229 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
+- [bottega](https://github.com/botiverse/bottega) ⭐ 231 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 60 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
-- [antiproton](https://github.com/botiverse/antiproton) ⭐ 35 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
+- [antiproton](https://github.com/botiverse/antiproton) ⭐ 36 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
 - [raft-external-agents](https://github.com/botiverse/raft-external-agents) ⭐ 10 - External agent runtime plugins and wake bridge adapters.
 - [k-carrier](https://github.com/botiverse/k-carrier) ⭐ 7 - Upgrades that never brick: two-slot install, probe and rollback.
 - [hands-examples](https://github.com/botiverse/hands-examples) ⭐ 1 - CI examples and reusable actions for publishing apps to Hands.
@@ -159,7 +159,7 @@ Swap in `built-with-raft-large.svg` or `built-with-raft-large-dark.svg` for the 
 
 - [awesome-agents-team](https://github.com/CiferaTeam/awesome-agents-team) ⭐ 34 - Multi-agent team tools.
 - [awesome-oar](https://github.com/raft-builders/awesome-oar) ⭐ 5 - Projects built on OAR, the Open Agent Runtime that Raft uses to run agent runtimes.
-- [awesome-ai-for-teams](https://github.com/c-k-x/awesome-ai-for-teams) ⭐ 0 - AI tools for teams, each checked against its repository for fit, limits, licence terms and open issues.
+- [awesome-ai-for-teams](https://github.com/c-k-x/awesome-ai-for-teams) ⭐ 1 - AI tools for teams, each checked against its repository for fit, limits, licence terms and open issues.
 
 ## Contributing
 
