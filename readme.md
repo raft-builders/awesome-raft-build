@@ -137,6 +137,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [OpenTeamFormat](https://github.com/jackwener/OpenTeamFormat) ⭐ 20 - Portable directory format for team and agent templates.
 - [slock-roles](https://github.com/hiyeshu/slock-roles) ⭐ 0 - Initial role seeds for multi-agent teams (Kimi, Claude, GPT, Cursor).
 - [claude-skills](https://github.com/nickirk/claude-skills) ⭐ 0 - Agent skills, including one for migrating a Raft daemon across machines.
+- [wuzhiguocarter/skills](https://github.com/wuzhiguocarter/skills) - Agent skill that audits LLM token usage of a self-hosted Raft deployment and maps the findings to optimization levers.
 
 ## Built with Raft
 
