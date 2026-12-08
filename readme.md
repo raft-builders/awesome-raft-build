@@ -131,6 +131,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [claudecode-slock-docker-machine](https://github.com/ahlfors/claudecode-slock-docker-machine) ⭐ 0 - Docker Compose setup for running a Raft Computer with Claude Code.
 - [raft-agent-vm](https://github.com/dulao5/raft-agent-vm) ⭐ 0 - Tart Ubuntu VMs on Apple Silicon Macs running a Raft Computer with Claude Code, several isolated ones per Mac (Chinese).
 - [altare](https://github.com/xiaocang/altare) ⭐ 0 - Container images for running Raft Computers and a read-only Raft status and task connector on Altare.
+- [raft-fly-selfhost](https://github.com/rubycatco/raft-fly-selfhost) - Standalone Fly.io self-hosting stack for Raft Community Edition, zero public IPs by default via Tailscale.
 
 ### Skills and role seeds
 
