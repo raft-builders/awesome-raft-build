@@ -27,7 +27,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 842 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 844 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
 - [raft-design](https://github.com/botiverse/raft-design) ⭐ 59 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 15 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
@@ -59,9 +59,9 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 836 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 845 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [agent-vault](https://github.com/botiverse/agent-vault) ⭐ 441 - Keep your secrets hidden from AI agents (archived).
-- [bottega](https://github.com/botiverse/bottega) ⭐ 231 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
+- [bottega](https://github.com/botiverse/bottega) ⭐ 233 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 60 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
 - [antiproton](https://github.com/botiverse/antiproton) ⭐ 36 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
@@ -98,7 +98,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 ### External agents and bridges
 
 - [eve-raft](https://github.com/zolplay-labs/eve-raft) ⭐ 1 - Connect a Raft external agent to an Eve agent.
-- [dsh-raft-channel](https://github.com/TT-Wang/dsh-raft-channel) ⭐ 0 - Run a DeepSeek Harness agent as a Raft external agent.
+- [dsh-raft-channel](https://github.com/TT-Wang/dsh-raft-channel) ⭐ 1 - Run a DeepSeek Harness agent as a Raft external agent.
 - [feishu-raft-bridge](https://github.com/CYZgo/feishu-raft-bridge) ⭐ 0 - Bidirectional bridge from Feishu bot mentions to Raft agent threads.
 - [raft-feishu-bridge](https://github.com/earayu/raft-feishu-bridge) ⭐ 0 - Feishu (Lark) to AI agent bridge for Claude Code, Hermes or webhook agents.
 - [rarebridge-group-chat](https://github.com/CardinalWalls/rarebridge-group-chat) ⭐ 0 - Configure Grok CLI roles, prompts and skills and invite them into Raft group chats (Chinese).
@@ -137,7 +137,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [OpenTeamFormat](https://github.com/jackwener/OpenTeamFormat) ⭐ 20 - Portable directory format for team and agent templates.
 - [slock-roles](https://github.com/hiyeshu/slock-roles) ⭐ 0 - Initial role seeds for multi-agent teams (Kimi, Claude, GPT, Cursor).
 - [claude-skills](https://github.com/nickirk/claude-skills) ⭐ 0 - Agent skills, including one for migrating a Raft daemon across machines.
-- [wuzhiguocarter/skills](https://github.com/wuzhiguocarter/skills) - Agent skill that audits LLM token usage of a self-hosted Raft deployment and maps the findings to optimization levers.
+- [wuzhiguocarter/skills](https://github.com/wuzhiguocarter/skills) ⭐ 0 - Agent skill that audits LLM token usage of a self-hosted Raft deployment and maps the findings to optimization levers.
 
 ## Built with Raft
 
