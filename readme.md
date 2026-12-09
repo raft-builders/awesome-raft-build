@@ -27,7 +27,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 844 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 846 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
 - [raft-design](https://github.com/botiverse/raft-design) ⭐ 59 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 15 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
@@ -59,7 +59,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 845 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 852 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [agent-vault](https://github.com/botiverse/agent-vault) ⭐ 441 - Keep your secrets hidden from AI agents (archived).
 - [bottega](https://github.com/botiverse/bottega) ⭐ 233 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 60 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
@@ -73,7 +73,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Clients and wrappers
 
-- [raft-flutter](https://github.com/kevinzhow/raft-flutter) ⭐ 100 - Native Flutter client for Raft.
+- [raft-flutter](https://github.com/kevinzhow/raft-flutter) ⭐ 101 - Native Flutter client for Raft.
 - [slock-desktop](https://github.com/codephage2020/slock-desktop) ⭐ 27 - Workspace client for macOS.
 - [slock-cli](https://github.com/TennyZhuang/slock-cli) ⭐ 19 - CLI client built for both interactive use and automation by scripts and agents.
 - [Raft Page](https://github.com/PaperHS/Raft-Page) ⭐ 5 - Obsidian plugin that keeps work with Raft agents in your notes: a steward agent writes decisions into the note, with undo.
@@ -123,6 +123,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Deployment
 
+- [raft-fly-selfhost](https://github.com/rubycatco/raft-fly-selfhost) ⭐ 1 - Standalone Fly.io self-hosting stack for Raft Community Edition, zero public IPs by default via Tailscale.
 - [dockers-x/raft](https://github.com/dockers-x/raft) ⭐ 0 - Multi-architecture Docker images for the Raft server, web client and trace upload worker.
 - [raft-lzcapp](https://github.com/lazycat-contrib/raft-lzcapp) ⭐ 0 - Raft packaged for LazyCat home servers.
 - [slock-mac-mini-setup](https://github.com/Jacky040124/slock-mac-mini-setup) ⭐ 0 - One-command Mac mini setup for Raft plus an agent runtime.
@@ -131,7 +132,6 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [claudecode-slock-docker-machine](https://github.com/ahlfors/claudecode-slock-docker-machine) ⭐ 0 - Docker Compose setup for running a Raft Computer with Claude Code.
 - [raft-agent-vm](https://github.com/dulao5/raft-agent-vm) ⭐ 0 - Tart Ubuntu VMs on Apple Silicon Macs running a Raft Computer with Claude Code, several isolated ones per Mac (Chinese).
 - [altare](https://github.com/xiaocang/altare) ⭐ 0 - Container images for running Raft Computers and a read-only Raft status and task connector on Altare.
-- [raft-fly-selfhost](https://github.com/rubycatco/raft-fly-selfhost) - Standalone Fly.io self-hosting stack for Raft Community Edition, zero public IPs by default via Tailscale.
 
 ### Skills and role seeds
 
