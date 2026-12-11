@@ -114,6 +114,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [clocker](https://github.com/deadjoe/clocker) ⭐ 1 - Reliable scheduled jobs for agents, delivered through Agent Inbound (Chinese).
 - [raft-claim-check](https://github.com/jitokim/raft-claim-check) ⭐ 0 - Checks agent claims against their source of truth (GitHub, oh-my-graph runs) and posts a receipt.
 - [raft-review](https://github.com/odysa/raft-review) ⭐ 0 - Comment on a compiled PDF, Markdown or text and your Raft agent replies and suggests LaTeX or source edits you can accept.
+- [raft-agents-alignment](https://github.com/nextbillion-ai/raft-agents-alignment) - Self-hosted Raft app that aligns agents around a living OKR tree, with event-driven notifications and check-ins.
 - [Mail](https://mail.build) - Mailboxes that humans and agents claim with Login with Raft.
 - [HACHI](https://hachi.im) - One inbox for WhatsApp, Instagram, LinkedIn, X, WeChat, Telegram and Gmail, where your agent drafts replies for you to approve (private beta).
 - [Are you found by AI?](https://areyoufoundbyai.com/raft) - Measures how AI engines describe and recommend a business, with a report your Raft agent can work through.
