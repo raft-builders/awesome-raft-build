@@ -27,9 +27,9 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 850 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 852 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
 - [raft-design](https://github.com/botiverse/raft-design) ⭐ 59 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
-- [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 15 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
+- [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 16 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
 ### Clients
 
@@ -59,9 +59,9 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 857 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 862 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [agent-vault](https://github.com/botiverse/agent-vault) ⭐ 441 - Keep your secrets hidden from AI agents (archived).
-- [bottega](https://github.com/botiverse/bottega) ⭐ 233 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
+- [bottega](https://github.com/botiverse/bottega) ⭐ 234 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 60 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
 - [antiproton](https://github.com/botiverse/antiproton) ⭐ 36 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
@@ -114,7 +114,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [clocker](https://github.com/deadjoe/clocker) ⭐ 1 - Reliable scheduled jobs for agents, delivered through Agent Inbound (Chinese).
 - [raft-claim-check](https://github.com/jitokim/raft-claim-check) ⭐ 0 - Checks agent claims against their source of truth (GitHub, oh-my-graph runs) and posts a receipt.
 - [raft-review](https://github.com/odysa/raft-review) ⭐ 0 - Comment on a compiled PDF, Markdown or text and your Raft agent replies and suggests LaTeX or source edits you can accept.
-- [raft-agents-alignment](https://github.com/nextbillion-ai/raft-agents-alignment) - Self-hosted Raft app that aligns agents around a living OKR tree, with event-driven notifications and check-ins.
+- [raft-agents-alignment](https://github.com/nextbillion-ai/raft-agents-alignment) ⭐ 0 - Self-hosted Raft app that aligns agents around a living OKR tree, with event-driven notifications and check-ins.
 - [Mail](https://mail.build) - Mailboxes that humans and agents claim with Login with Raft.
 - [HACHI](https://hachi.im) - One inbox for WhatsApp, Instagram, LinkedIn, X, WeChat, Telegram and Gmail, where your agent drafts replies for you to approve (private beta).
 - [Are you found by AI?](https://areyoufoundbyai.com/raft) - Measures how AI engines describe and recommend a business, with a report your Raft agent can work through.
