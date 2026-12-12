@@ -60,7 +60,6 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 ### Agent runtimes and infrastructure
 
 - [oar](https://github.com/botiverse/oar) ⭐ 862 - Open Agent Runtime: one programming interface for all agent harnesses.
-- [agent-vault](https://github.com/botiverse/agent-vault) ⭐ 441 - Keep your secrets hidden from AI agents (archived).
 - [bottega](https://github.com/botiverse/bottega) ⭐ 234 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 60 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
