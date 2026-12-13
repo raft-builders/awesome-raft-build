@@ -59,8 +59,8 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 864 - Open Agent Runtime: one programming interface for all agent harnesses.
-- [bottega](https://github.com/botiverse/bottega) ⭐ 234 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
+- [oar](https://github.com/botiverse/oar) ⭐ 867 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [bottega](https://github.com/botiverse/bottega) ⭐ 235 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 60 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
 - [antiproton](https://github.com/botiverse/antiproton) ⭐ 36 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
@@ -160,7 +160,7 @@ Swap in `built-with-raft-large.svg` or `built-with-raft-large-dark.svg` for the 
 ## Related lists
 
 - [awesome-agents-team](https://github.com/CiferaTeam/awesome-agents-team) ⭐ 34 - Multi-agent team tools.
-- [awesome-oar](https://github.com/raft-builders/awesome-oar) ⭐ 5 - Projects built on OAR, the Open Agent Runtime that Raft uses to run agent runtimes.
+- [awesome-oar](https://github.com/raft-builders/awesome-oar) ⭐ 6 - Projects built on OAR, the Open Agent Runtime that Raft uses to run agent runtimes.
 - [awesome-ai-for-teams](https://github.com/c-k-x/awesome-ai-for-teams) ⭐ 1 - AI tools for teams, each checked against its repository for fit, limits, licence terms and open issues.
 
 ## Contributing
