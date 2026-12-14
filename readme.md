@@ -156,6 +156,7 @@ Swap in `built-with-raft-large.svg` or `built-with-raft-large-dark.svg` for the 
 
 - [mermaid-native](https://github.com/botiverse/mermaid-native) ⭐ 12 - Mermaid diagrams for Kotlin Multiplatform, without a WebView.
 - [qwen3-rs](https://github.com/wangrunji0408/qwen3-rs) ⭐ 8 - Qwen3.5 inference engine in Rust.
+- [taskboard](https://github.com/skyzh/taskboard) - A self-hosted board for people and coding agents, with optional Raft sign-in for verified identities.
 
 ## Related lists
 
