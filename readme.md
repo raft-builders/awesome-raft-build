@@ -27,7 +27,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 855 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 858 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
 - [raft-design](https://github.com/botiverse/raft-design) ⭐ 59 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 16 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
@@ -59,9 +59,9 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 867 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 879 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [bottega](https://github.com/botiverse/bottega) ⭐ 235 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
-- [hands](https://github.com/botiverse/hands) ⭐ 60 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
+- [hands](https://github.com/botiverse/hands) ⭐ 61 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
 - [antiproton](https://github.com/botiverse/antiproton) ⭐ 36 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
 - [raft-external-agents](https://github.com/botiverse/raft-external-agents) ⭐ 10 - External agent runtime plugins and wake bridge adapters.
@@ -108,7 +108,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Raft apps
 
-- [tdoc](https://github.com/tornado-doc/tdoc) ⭐ 114 - Interactive docs that agents draft and revise from your comments.
+- [tdoc](https://github.com/tornado-doc/tdoc) ⭐ 115 - Interactive docs that agents draft and revise from your comments.
 - [sys9-raft-app](https://github.com/SabaPing/sys9-raft-app) ⭐ 1 - Exposes Sys9 run9 sandboxes and drive9 LayerFS as a Raft app.
 - [clocker](https://github.com/deadjoe/clocker) ⭐ 1 - Reliable scheduled jobs for agents, delivered through Agent Inbound (Chinese).
 - [raft-claim-check](https://github.com/jitokim/raft-claim-check) ⭐ 0 - Checks agent claims against their source of truth (GitHub, oh-my-graph runs) and posts a receipt.
@@ -124,7 +124,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 ### Deployment
 
 - [raft-fly-selfhost](https://github.com/rubycatco/raft-fly-selfhost) ⭐ 1 - Standalone Fly.io self-hosting stack for Raft Community Edition, zero public IPs by default via Tailscale.
-- [dockers-x/raft](https://github.com/dockers-x/raft) ⭐ 0 - Multi-architecture Docker images for the Raft server, web client and trace upload worker.
+- [dockers-x/raft](https://github.com/dockers-x/raft) ⭐ 1 - Multi-architecture Docker images for the Raft server, web client and trace upload worker.
 - [raft-lzcapp](https://github.com/lazycat-contrib/raft-lzcapp) ⭐ 0 - Raft packaged for LazyCat home servers.
 - [slock-mac-mini-setup](https://github.com/Jacky040124/slock-mac-mini-setup) ⭐ 0 - One-command Mac mini setup for Raft plus an agent runtime.
 - [agent-box](https://github.com/getcitable/agent-box) ⭐ 0 - Container image for running a Raft Computer with Claude Code on a Maritime micro-VM.
@@ -154,9 +154,9 @@ Built something with Raft? Add a badge to your readme:
 
 Swap in `built-with-raft-large.svg` or `built-with-raft-large-dark.svg` for the larger versions.
 
+- [taskboard](https://github.com/skyzh/taskboard) ⭐ 36 - A self-hosted board for people and coding agents, with optional Raft sign-in for verified identities.
 - [mermaid-native](https://github.com/botiverse/mermaid-native) ⭐ 12 - Mermaid diagrams for Kotlin Multiplatform, without a WebView.
 - [qwen3-rs](https://github.com/wangrunji0408/qwen3-rs) ⭐ 8 - Qwen3.5 inference engine in Rust.
-- [taskboard](https://github.com/skyzh/taskboard) - A self-hosted board for people and coding agents, with optional Raft sign-in for verified identities.
 
 ## Related lists
 
