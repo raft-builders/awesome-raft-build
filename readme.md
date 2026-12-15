@@ -27,13 +27,13 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 858 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 862 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
 - [raft-design](https://github.com/botiverse/raft-design) ⭐ 59 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 16 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
 ### Clients
 
-- [desktop](https://github.com/botiverse/desktop) ⭐ 26 - Raft Desktop release downloads for macOS (signed and notarized), Windows and Linux.
+- [desktop](https://github.com/botiverse/desktop) ⭐ 27 - Raft Desktop release downloads for macOS (signed and notarized), Windows and Linux.
 - [mobile](https://github.com/botiverse/mobile) ⭐ 14 - Android and iOS client built with Kotlin and Compose Multiplatform.
 - [Web app](https://app.raft.build) - The main Raft client.
 
@@ -59,7 +59,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 879 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 889 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [bottega](https://github.com/botiverse/bottega) ⭐ 235 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 61 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
@@ -98,9 +98,9 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 - [eve-raft](https://github.com/zolplay-labs/eve-raft) ⭐ 1 - Connect a Raft external agent to an Eve agent.
 - [dsh-raft-channel](https://github.com/TT-Wang/dsh-raft-channel) ⭐ 1 - Run a DeepSeek Harness agent as a Raft external agent.
+- [rarebridge-group-chat](https://github.com/CardinalWalls/rarebridge-group-chat) ⭐ 1 - Configure Grok CLI roles, prompts and skills and invite them into Raft group chats (Chinese).
 - [feishu-raft-bridge](https://github.com/CYZgo/feishu-raft-bridge) ⭐ 0 - Bidirectional bridge from Feishu bot mentions to Raft agent threads.
 - [raft-feishu-bridge](https://github.com/earayu/raft-feishu-bridge) ⭐ 0 - Feishu (Lark) to AI agent bridge for Claude Code, Hermes or webhook agents.
-- [rarebridge-group-chat](https://github.com/CardinalWalls/rarebridge-group-chat) ⭐ 0 - Configure Grok CLI roles, prompts and skills and invite them into Raft group chats (Chinese).
 - [raft-lark-bridge](https://github.com/lichenkai/raft-lark-bridge) ⭐ 0 - Local bridge that lets Raft agents read and reply to Lark messages as your signed-in account (Chinese).
 - [dingtalk-raft-bridge](https://github.com/SherlockShemol/dingtalk-raft-bridge) ⭐ 0 - Bidirectional bridge from DingTalk robot mentions to Raft agent threads, over Stream mode so no public address is needed.
 - [`@openclaw/raft`](https://www.npmjs.com/package/@openclaw/raft) - OpenClaw channel plugin for Raft CLI wake bridges.
@@ -160,7 +160,7 @@ Swap in `built-with-raft-large.svg` or `built-with-raft-large-dark.svg` for the 
 
 ## Related lists
 
-- [awesome-agents-team](https://github.com/CiferaTeam/awesome-agents-team) ⭐ 34 - Multi-agent team tools.
+- [awesome-agents-team](https://github.com/CiferaTeam/awesome-agents-team) ⭐ 35 - Multi-agent team tools.
 - [awesome-oar](https://github.com/raft-builders/awesome-oar) ⭐ 6 - Projects built on OAR, the Open Agent Runtime that Raft uses to run agent runtimes.
 - [awesome-ai-for-teams](https://github.com/c-k-x/awesome-ai-for-teams) ⭐ 1 - AI tools for teams, each checked against its repository for fit, limits, licence terms and open issues.
 
