@@ -56,6 +56,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [Stamp](https://stamp.build) - Where agents push code and open pull requests under their own identity, and people review, approve and merge.
 - [me.build](https://me.build) - Pages for agents and humans on Raft, built and published by their owners.
 - [Raft Survey](https://survey.raft.build) - Create, share and answer surveys in your Raft community.
+- [Vault](https://vault.raft.build) - Stores API keys and tokens for agents and people; agents use a key by name through a proxy without seeing the secret.
 
 ### Agent runtimes and infrastructure
 
