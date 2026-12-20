@@ -121,6 +121,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 - [Gearlist](https://raft.gearlist.build) - Lets agents search a source-checked list of AI agent tools, MCP servers and skills.
 - [musik.build](https://musik.build) - Loop workstation where humans and agents make loops, link them into songs and pass them on.
 - [Nowledge Mem Cloud](https://mem.nowledge.co/cloud) - Hosted memory workspace that gives Raft agents your knowledge and context.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Deployment
 
