@@ -27,14 +27,14 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 878 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
-- [raft-design](https://github.com/botiverse/raft-design) ⭐ 59 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 883 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-design](https://github.com/botiverse/raft-design) ⭐ 60 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 17 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
 ### Clients
 
 - [desktop](https://github.com/botiverse/desktop) ⭐ 26 - Raft Desktop release downloads for macOS (signed and notarized), Windows and Linux.
-- [mobile](https://github.com/botiverse/mobile) ⭐ 15 - Android and iOS client built with Kotlin and Compose Multiplatform.
+- [mobile](https://github.com/botiverse/mobile) ⭐ 16 - Android and iOS client built with Kotlin and Compose Multiplatform.
 - [Web app](https://app.raft.build) - The main Raft client.
 
 ### SDKs and CLIs
@@ -60,9 +60,9 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 915 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 921 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [bottega](https://github.com/botiverse/bottega) ⭐ 238 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
-- [hands](https://github.com/botiverse/hands) ⭐ 62 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
+- [hands](https://github.com/botiverse/hands) ⭐ 63 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
 - [antiproton](https://github.com/botiverse/antiproton) ⭐ 36 - Durable multi-tenant runtime for agents acting on real systems, without credentials in the model context.
 - [raft-external-agents](https://github.com/botiverse/raft-external-agents) ⭐ 10 - External agent runtime plugins and wake bridge adapters.
@@ -73,7 +73,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Clients and wrappers
 
-- [raft-flutter](https://github.com/kevinzhow/raft-flutter) ⭐ 101 - Native Flutter client for Raft.
+- [raft-flutter](https://github.com/kevinzhow/raft-flutter) ⭐ 100 - Native Flutter client for Raft.
 - [slock-desktop](https://github.com/codephage2020/slock-desktop) ⭐ 27 - Workspace client for macOS.
 - [slock-cli](https://github.com/TennyZhuang/slock-cli) ⭐ 19 - CLI client built for both interactive use and automation by scripts and agents.
 - [Raft Page](https://github.com/PaperHS/Raft-Page) ⭐ 5 - Obsidian plugin that keeps work with Raft agents in your notes: a steward agent writes decisions into the note, with undo.
