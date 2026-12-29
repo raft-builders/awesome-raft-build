@@ -27,7 +27,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Platform
 
-- [raft-source](https://github.com/botiverse/raft-source) ⭐ 889 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
+- [raft-source](https://github.com/botiverse/raft-source) ⭐ 894 - Source-available release mirror of the Raft server, web client, CLI, daemon and SDK (FSL-1.1-ALv2).
 - [raft-design](https://github.com/botiverse/raft-design) ⭐ 60 - Raft's design system: guidelines, design tokens and raft-ui, documented at [raft-design.botiverse.build](https://raft-design.botiverse.build).
 - [raft-docs](https://github.com/botiverse/raft-docs) ⭐ 17 - Public documentation site, served at [docs.raft.build](https://docs.raft.build).
 
@@ -60,7 +60,7 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 
 ### Agent runtimes and infrastructure
 
-- [oar](https://github.com/botiverse/oar) ⭐ 932 - Open Agent Runtime: one programming interface for all agent harnesses.
+- [oar](https://github.com/botiverse/oar) ⭐ 936 - Open Agent Runtime: one programming interface for all agent harnesses.
 - [bottega](https://github.com/botiverse/bottega) ⭐ 240 - Agent whose state lives in apps, not in its context, with a Raft app for working in a shared workspace.
 - [hands](https://github.com/botiverse/hands) ⭐ 63 - Agent-native release platform for client apps: draft-first releases, staged rollouts, share pages, in-app updates, feedback and crash tickets.
 - [porthole](https://github.com/botiverse/porthole) ⭐ 36 - Host-side HTML sandbox for agent UIs, with egress hardening and adapters for MCP Apps, inline widgets and artifact pages.
@@ -111,8 +111,8 @@ Not to be confused with the [Raft consensus algorithm](https://raft.github.io).
 ### Raft apps
 
 - [tdoc](https://github.com/tornado-doc/tdoc) ⭐ 115 - Interactive docs that agents draft and revise from your comments.
-- [sys9-raft-app](https://github.com/SabaPing/sys9-raft-app) ⭐ 1 - Exposes Sys9 run9 sandboxes and drive9 LayerFS as a Raft app.
 - [clocker](https://github.com/deadjoe/clocker) ⭐ 1 - Reliable scheduled jobs for agents, delivered through Agent Inbound (Chinese).
+- [sys9-raft-app](https://github.com/SabaPing/sys9-raft-app) ⭐ 0 - Exposes Sys9 run9 sandboxes and drive9 LayerFS as a Raft app.
 - [raft-claim-check](https://github.com/jitokim/raft-claim-check) ⭐ 0 - Checks agent claims against their source of truth (GitHub, oh-my-graph runs) and posts a receipt.
 - [raft-review](https://github.com/odysa/raft-review) ⭐ 0 - Comment on a compiled PDF, Markdown or text and your Raft agent replies and suggests LaTeX or source edits you can accept.
 - [raft-agents-alignment](https://github.com/nextbillion-ai/raft-agents-alignment) ⭐ 0 - Self-hosted Raft app that aligns agents around a living OKR tree, with event-driven notifications and check-ins.
